@@ -1,0 +1,6 @@
+transformers
+datasets
+evaluate
+rouge-score
+pandas
+torch

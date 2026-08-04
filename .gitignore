@@ -1,0 +1,36 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+*/venv/
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python packaging/build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test/output caches
+.pytest_cache/
+coverage.xml
+htmlcov/
+
+# Generated or local output
+outputs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/

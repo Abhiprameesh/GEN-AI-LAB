@@ -1,0 +1,8 @@
+transformers>=4.38.0
+datasets>=2.18.0
+torch>=2.2.0
+evaluate>=0.4.1
+sacrebleu>=2.4.0
+pandas>=2.2.0
+matplotlib>=3.8.0
+numpy>=1.26.0
